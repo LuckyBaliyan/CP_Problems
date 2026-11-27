@@ -47,7 +47,6 @@ public class BGrapefruitJuice {
             }
 
             long curr = total - juiceSum + ((long)(i / k + 1) * p);
-            //out.prinltn(curr);
 
             ans = Math.max(ans, curr);
         }
